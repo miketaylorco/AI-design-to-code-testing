@@ -1,0 +1,59 @@
+{
+  "button": {
+    "default": {
+      "$type": "number",
+      "$value": 999,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:14",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:fc9089c8b29c398d7297d56cdf026add7dc60a47/-1:-1",
+          "targetVariableName": "full",
+          "targetVariableSetId": "VariableCollectionId:d6ad630d07216bbdb6b8a6b9e66b49e5711f7bb3/-1:-1",
+          "targetVariableSetName": "Primitives - Radii"
+        }
+      }
+    }
+  },
+  "tag": {
+    "default": {
+      "$type": "number",
+      "$value": 999,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:15",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:fc9089c8b29c398d7297d56cdf026add7dc60a47/-1:-1",
+          "targetVariableName": "full",
+          "targetVariableSetId": "VariableCollectionId:d6ad630d07216bbdb6b8a6b9e66b49e5711f7bb3/-1:-1",
+          "targetVariableSetName": "Primitives - Radii"
+        }
+      }
+    }
+  },
+  "panel": {
+    "default": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:96:40",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:4478f8538e9568b869a2197ed7fd5bb5e20cc521/-1:-1",
+          "targetVariableName": "600",
+          "targetVariableSetId": "VariableCollectionId:d6ad630d07216bbdb6b8a6b9e66b49e5711f7bb3/-1:-1",
+          "targetVariableSetName": "Primitives - Radii"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mode 1"
+  }
+}

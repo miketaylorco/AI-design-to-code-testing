@@ -1,0 +1,2076 @@
+{
+  "styles": {
+    "colors": [],
+    "textStyles": [
+      {
+        "name": "headings/xl/default",
+        "token": "headings-xl-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "-2px"
+      },
+      {
+        "name": "headings/lg/default",
+        "token": "headings-lg-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-1px"
+      },
+      {
+        "name": "headings/md/default",
+        "token": "headings-md-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1px"
+      },
+      {
+        "name": "headings/md/hover",
+        "token": "headings-md-hover",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1px",
+        "textDecoration": "underline"
+      },
+      {
+        "name": "headings/sm/default",
+        "token": "headings-sm-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.5px"
+      },
+      {
+        "name": "text/xl/default",
+        "token": "text-xl-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "400",
+        "fontSize": "26px",
+        "lineHeight": "34px",
+        "letterSpacing": "-0.5px"
+      },
+      {
+        "name": "text/xl/strong",
+        "token": "text-xl-strong",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "26px",
+        "lineHeight": "34px",
+        "letterSpacing": "-0.5px"
+      },
+      {
+        "name": "text/lg/default",
+        "token": "text-lg-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "400",
+        "fontSize": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.30000001192092896px"
+      },
+      {
+        "name": "text/lg/strong",
+        "token": "text-lg-strong",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.30000001192092896px"
+      },
+      {
+        "name": "text/md/default",
+        "token": "text-md-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "400",
+        "fontSize": "18px",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.10000000149011612px"
+      },
+      {
+        "name": "text/md/strong",
+        "token": "text-md-strong",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "600",
+        "fontSize": "18px",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.10000000149011612px"
+      },
+      {
+        "name": "text/sm/default",
+        "token": "text-sm-default",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "400",
+        "fontSize": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "0px"
+      },
+      {
+        "name": "text/sm/strong",
+        "token": "text-sm-strong",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "600",
+        "fontSize": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "0px"
+      },
+      {
+        "name": "button/lg",
+        "token": "button-lg",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "20px",
+        "letterSpacing": "-0.30000001192092896px"
+      },
+      {
+        "name": "button/md",
+        "token": "button-md",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "18px",
+        "letterSpacing": "-0.10000000149011612px"
+      },
+      {
+        "name": "button/sm",
+        "token": "button-sm",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "700",
+        "fontSize": "15px",
+        "letterSpacing": "0px"
+      },
+      {
+        "name": "tag/sm",
+        "token": "tag-sm",
+        "type": "text",
+        "fontFamily": "Onest",
+        "fontWeight": "400",
+        "fontSize": "15px",
+        "letterSpacing": "0px"
+      }
+    ],
+    "effectStyles": [],
+    "gridStyles": []
+  },
+  "collections": {
+    "Primitives - Colour": {
+      "id": "VariableCollectionId:40:314",
+      "modes": [
+        {
+          "id": "40:0",
+          "name": "Value"
+        }
+      ],
+      "variables": {
+        "colors": [
+          {
+            "name": "grey-light/500",
+            "token": "grey-light-500",
+            "type": "color",
+            "value": "#f7f7f7",
+            "values": {
+              "Value": "#f7f7f7"
+            }
+          },
+          {
+            "name": "grey-light/400",
+            "token": "grey-light-400",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Value": "#ffffff"
+            }
+          },
+          {
+            "name": "grey-light/600",
+            "token": "grey-light-600",
+            "type": "color",
+            "value": "#ebebeb",
+            "values": {
+              "Value": "#ebebeb"
+            }
+          },
+          {
+            "name": "pink/500",
+            "token": "pink-500",
+            "type": "color",
+            "value": "#e50063",
+            "values": {
+              "Value": "#e50063"
+            }
+          },
+          {
+            "name": "grey-dark/400",
+            "token": "grey-dark-400",
+            "type": "color",
+            "value": "#525560",
+            "values": {
+              "Value": "#525560"
+            }
+          },
+          {
+            "name": "grey-dark/500",
+            "token": "grey-dark-500",
+            "type": "color",
+            "value": "#3b3d45",
+            "values": {
+              "Value": "#3b3d45"
+            }
+          },
+          {
+            "name": "grey-dark/600",
+            "token": "grey-dark-600",
+            "type": "color",
+            "value": "#2f3137",
+            "values": {
+              "Value": "#2f3137"
+            }
+          },
+          {
+            "name": "lime/500",
+            "token": "lime-500",
+            "type": "color",
+            "value": "#beee62",
+            "values": {
+              "Value": "#beee62"
+            }
+          },
+          {
+            "name": "pink/600",
+            "token": "pink-600",
+            "type": "color",
+            "value": "#c60257",
+            "values": {
+              "Value": "#c60257"
+            }
+          },
+          {
+            "name": "lime/600",
+            "token": "lime-600",
+            "type": "color",
+            "value": "#aadd4a",
+            "values": {
+              "Value": "#aadd4a"
+            }
+          },
+          {
+            "name": "transparent/pink/150",
+            "token": "transparent-pink-150",
+            "type": "color",
+            "value": "rgba(229, 0, 99, 0.15)",
+            "values": {
+              "Value": "rgba(229, 0, 99, 0.15)"
+            }
+          },
+          {
+            "name": "transparent/lime/150",
+            "token": "transparent-lime-150",
+            "type": "color",
+            "value": "rgba(190, 238, 98, 0.15)",
+            "values": {
+              "Value": "rgba(190, 238, 98, 0.15)"
+            }
+          },
+          {
+            "name": "transparent/pink/500",
+            "token": "transparent-pink-500",
+            "type": "color",
+            "value": "rgba(229, 0, 99, 0.5)",
+            "values": {
+              "Value": "rgba(229, 0, 99, 0.5)"
+            }
+          },
+          {
+            "name": "transparent/lime/500",
+            "token": "transparent-lime-500",
+            "type": "color",
+            "value": "rgba(190, 238, 98, 0.5)",
+            "values": {
+              "Value": "rgba(190, 238, 98, 0.5)"
+            }
+          }
+        ],
+        "numbers": [],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Primitives - Typography": {
+      "id": "VariableCollectionId:40:319",
+      "modes": [
+        {
+          "id": "40:2",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "font-size/550",
+            "token": "font-size-550",
+            "type": "float",
+            "value": 22
+          },
+          {
+            "name": "font-size/500",
+            "token": "font-size-500",
+            "type": "float",
+            "value": 20
+          },
+          {
+            "name": "font-size/450",
+            "token": "font-size-450",
+            "type": "float",
+            "value": 18
+          },
+          {
+            "name": "font-size/400",
+            "token": "font-size-400",
+            "type": "float",
+            "value": 16,
+            "description": "400 is the base size on which the type scale is set. Scale is based on a major second (1.125)"
+          },
+          {
+            "name": "font-size/700",
+            "token": "font-size-700",
+            "type": "float",
+            "value": 28
+          },
+          {
+            "name": "font-size/200",
+            "token": "font-size-200",
+            "type": "float",
+            "value": 12
+          },
+          {
+            "name": "font-size/1500",
+            "token": "font-size-1500",
+            "type": "float",
+            "value": 72
+          },
+          {
+            "name": "font-size/350",
+            "token": "font-size-350",
+            "type": "float",
+            "value": 15
+          },
+          {
+            "name": "font-size/1400",
+            "token": "font-size-1400",
+            "type": "float",
+            "value": 64
+          },
+          {
+            "name": "font-size/1200",
+            "token": "font-size-1200",
+            "type": "float",
+            "value": 48
+          },
+          {
+            "name": "font-size/1000",
+            "token": "font-size-1000",
+            "type": "float",
+            "value": 40
+          },
+          {
+            "name": "font-size/600",
+            "token": "font-size-600",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "font-size/250",
+            "token": "font-size-250",
+            "type": "float",
+            "value": 13
+          },
+          {
+            "name": "font-size/900",
+            "token": "font-size-900",
+            "type": "float",
+            "value": 36
+          },
+          {
+            "name": "font-size/300",
+            "token": "font-size-300",
+            "type": "float",
+            "value": 14
+          },
+          {
+            "name": "font-size/800",
+            "token": "font-size-800",
+            "type": "float",
+            "value": 32
+          },
+          {
+            "name": "font-size/1300",
+            "token": "font-size-1300",
+            "type": "float",
+            "value": 56
+          },
+          {
+            "name": "font-size/100",
+            "token": "font-size-100",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "font-size/650",
+            "token": "font-size-650",
+            "type": "float",
+            "value": 26
+          },
+          {
+            "name": "font-line-height/1900",
+            "token": "font-line-height-1900",
+            "type": "float",
+            "value": 88
+          },
+          {
+            "name": "font-line-height/1600",
+            "token": "font-line-height-1600",
+            "type": "float",
+            "value": 64
+          },
+          {
+            "name": "font-line-height/1300",
+            "token": "font-line-height-1300",
+            "type": "float",
+            "value": 48
+          },
+          {
+            "name": "font-line-height/1800",
+            "token": "font-line-height-1800",
+            "type": "float",
+            "value": 80
+          },
+          {
+            "name": "font-line-height/750",
+            "token": "font-line-height-750",
+            "type": "float",
+            "value": 26
+          },
+          {
+            "name": "font-line-height/600",
+            "token": "font-line-height-600",
+            "type": "float",
+            "value": 20
+          },
+          {
+            "name": "font-line-height/700",
+            "token": "font-line-height-700",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "font-line-height/1400",
+            "token": "font-line-height-1400",
+            "type": "float",
+            "value": 56
+          },
+          {
+            "name": "font-line-height/1000",
+            "token": "font-line-height-1000",
+            "type": "float",
+            "value": 36
+          },
+          {
+            "name": "font-line-height/200",
+            "token": "font-line-height-200",
+            "type": "float",
+            "value": 12
+          },
+          {
+            "name": "font-line-height/1700",
+            "token": "font-line-height-1700",
+            "type": "float",
+            "value": 72
+          },
+          {
+            "name": "font-line-height/500",
+            "token": "font-line-height-500",
+            "type": "float",
+            "value": 18
+          },
+          {
+            "name": "font-line-height/1500",
+            "token": "font-line-height-1500",
+            "type": "float",
+            "value": 60
+          },
+          {
+            "name": "font-line-height/1200",
+            "token": "font-line-height-1200",
+            "type": "float",
+            "value": 40
+          },
+          {
+            "name": "font-line-height/900",
+            "token": "font-line-height-900",
+            "type": "float",
+            "value": 32
+          },
+          {
+            "name": "font-line-height/400",
+            "token": "font-line-height-400",
+            "type": "float",
+            "value": 16
+          },
+          {
+            "name": "font-line-height/800",
+            "token": "font-line-height-800",
+            "type": "float",
+            "value": 28
+          },
+          {
+            "name": "font-line-height/100",
+            "token": "font-line-height-100",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "font-weight/800",
+            "token": "font-weight-800",
+            "type": "float",
+            "value": 800
+          },
+          {
+            "name": "font-weight/700",
+            "token": "font-weight-700",
+            "type": "float",
+            "value": 700
+          },
+          {
+            "name": "font-weight/600",
+            "token": "font-weight-600",
+            "type": "float",
+            "value": 600
+          },
+          {
+            "name": "font-weight/900",
+            "token": "font-weight-900",
+            "type": "float",
+            "value": 900
+          },
+          {
+            "name": "font-weight/500",
+            "token": "font-weight-500",
+            "type": "float",
+            "value": 500
+          },
+          {
+            "name": "font-weight/100",
+            "token": "font-weight-100",
+            "type": "float",
+            "value": 100
+          },
+          {
+            "name": "font-weight/400",
+            "token": "font-weight-400",
+            "type": "float",
+            "value": 400
+          },
+          {
+            "name": "font-weight/300",
+            "token": "font-weight-300",
+            "type": "float",
+            "value": 300
+          },
+          {
+            "name": "font-weight/200",
+            "token": "font-weight-200",
+            "type": "float",
+            "value": 200
+          },
+          {
+            "name": "font-letter-spacing/500",
+            "token": "font-letter-spacing-500",
+            "type": "float",
+            "value": 0.5
+          },
+          {
+            "name": "font-letter-spacing/400",
+            "token": "font-letter-spacing-400",
+            "type": "float",
+            "value": 0.4000000059604645
+          },
+          {
+            "name": "font-letter-spacing/100",
+            "token": "font-letter-spacing-100",
+            "type": "float",
+            "value": 0.10000000149011612
+          },
+          {
+            "name": "font-letter-spacing/200",
+            "token": "font-letter-spacing-200",
+            "type": "float",
+            "value": 0.20000000298023224
+          },
+          {
+            "name": "font-letter-spacing/0",
+            "token": "font-letter-spacing-0",
+            "type": "float",
+            "value": 0
+          },
+          {
+            "name": "font-letter-spacing/-100",
+            "token": "font-letter-spacing-100",
+            "type": "float",
+            "value": -0.10000000149011612
+          },
+          {
+            "name": "font-letter-spacing/-300",
+            "token": "font-letter-spacing-300",
+            "type": "float",
+            "value": -0.30000001192092896
+          },
+          {
+            "name": "font-letter-spacing/-400",
+            "token": "font-letter-spacing-400",
+            "type": "float",
+            "value": -0.4000000059604645
+          },
+          {
+            "name": "font-letter-spacing/300",
+            "token": "font-letter-spacing-300",
+            "type": "float",
+            "value": 0.30000001192092896
+          },
+          {
+            "name": "font-letter-spacing/-200",
+            "token": "font-letter-spacing-200",
+            "type": "float",
+            "value": -0.20000000298023224
+          },
+          {
+            "name": "font-letter-spacing/-500",
+            "token": "font-letter-spacing-500",
+            "type": "float",
+            "value": -0.5
+          },
+          {
+            "name": "font-line-height/300",
+            "token": "font-line-height-300",
+            "type": "float",
+            "value": 14
+          },
+          {
+            "name": "font-line-height/850",
+            "token": "font-line-height-850",
+            "type": "float",
+            "value": 30
+          },
+          {
+            "name": "font-line-height/950",
+            "token": "font-line-height-950",
+            "type": "float",
+            "value": 34
+          },
+          {
+            "name": "font-weight/thin",
+            "token": "font-weight-thin",
+            "type": "float",
+            "value": 100
+          },
+          {
+            "name": "font-weight/extra-light",
+            "token": "font-weight-extra-light",
+            "type": "float",
+            "value": 200
+          },
+          {
+            "name": "font-weight/light",
+            "token": "font-weight-light",
+            "type": "float",
+            "value": 300
+          },
+          {
+            "name": "font-weight/regular",
+            "token": "font-weight-regular",
+            "type": "float",
+            "value": 400
+          },
+          {
+            "name": "font-weight/medium",
+            "token": "font-weight-medium",
+            "type": "float",
+            "value": 500
+          },
+          {
+            "name": "font-weight/semibold",
+            "token": "font-weight-semibold",
+            "type": "float",
+            "value": 600
+          },
+          {
+            "name": "font-weight/bold",
+            "token": "font-weight-bold",
+            "type": "float",
+            "value": 700
+          },
+          {
+            "name": "font-weight/extra-bold",
+            "token": "font-weight-extra-bold",
+            "type": "float",
+            "value": 800
+          },
+          {
+            "name": "font-weight/black",
+            "token": "font-weight-black",
+            "type": "float",
+            "value": 900
+          },
+          {
+            "name": "font-letter-spacing/-3000",
+            "token": "font-letter-spacing-3000",
+            "type": "float",
+            "value": -3
+          },
+          {
+            "name": "font-letter-spacing/-1000",
+            "token": "font-letter-spacing-1000",
+            "type": "float",
+            "value": -1
+          },
+          {
+            "name": "font-letter-spacing/-2000",
+            "token": "font-letter-spacing-2000",
+            "type": "float",
+            "value": -2
+          },
+          {
+            "name": "font-line-height/650",
+            "token": "font-line-height-650",
+            "type": "float",
+            "value": 22
+          }
+        ],
+        "strings": [
+          {
+            "name": "font-family/headings",
+            "token": "font-family-headings",
+            "type": "string",
+            "value": "Onest"
+          },
+          {
+            "name": "font-family/text",
+            "token": "font-family-text",
+            "type": "string",
+            "value": "Onest"
+          }
+        ],
+        "booleans": []
+      }
+    },
+    "Primitives - Spacing": {
+      "id": "VariableCollectionId:40:322",
+      "modes": [
+        {
+          "id": "40:3",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "positive/400",
+            "token": "positive-400",
+            "type": "float",
+            "value": 16
+          },
+          {
+            "name": "positive/50",
+            "token": "positive-50",
+            "type": "float",
+            "value": 2
+          },
+          {
+            "name": "positive/1400",
+            "token": "positive-1400",
+            "type": "float",
+            "value": 56
+          },
+          {
+            "name": "positive/3400",
+            "token": "positive-3400",
+            "type": "float",
+            "value": 135
+          },
+          {
+            "name": "positive/2400",
+            "token": "positive-2400",
+            "type": "float",
+            "value": 96
+          },
+          {
+            "name": "positive/300",
+            "token": "positive-300",
+            "type": "float",
+            "value": 12
+          },
+          {
+            "name": "positive/100",
+            "token": "positive-100",
+            "type": "float",
+            "value": 4
+          },
+          {
+            "name": "positive/2000",
+            "token": "positive-2000",
+            "type": "float",
+            "value": 80
+          },
+          {
+            "name": "positive/3200",
+            "token": "positive-3200",
+            "type": "float",
+            "value": 128
+          },
+          {
+            "name": "positive/none",
+            "token": "positive-none",
+            "type": "float",
+            "value": 0
+          },
+          {
+            "name": "positive/px",
+            "token": "positive-px",
+            "type": "float",
+            "value": 1
+          },
+          {
+            "name": "positive/650",
+            "token": "positive-650",
+            "type": "float",
+            "value": 26
+          },
+          {
+            "name": "positive/1200",
+            "token": "positive-1200",
+            "type": "float",
+            "value": 48
+          },
+          {
+            "name": "positive/200",
+            "token": "positive-200",
+            "type": "float",
+            "value": 8
+          },
+          {
+            "name": "positive/800",
+            "token": "positive-800",
+            "type": "float",
+            "value": 32
+          },
+          {
+            "name": "positive/150",
+            "token": "positive-150",
+            "type": "float",
+            "value": 6
+          },
+          {
+            "name": "positive/900",
+            "token": "positive-900",
+            "type": "float",
+            "value": 36
+          },
+          {
+            "name": "positive/600",
+            "token": "positive-600",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "positive/1600",
+            "token": "positive-1600",
+            "type": "float",
+            "value": 64
+          },
+          {
+            "name": "positive/1000",
+            "token": "positive-1000",
+            "type": "float",
+            "value": 40
+          },
+          {
+            "name": "positive/700",
+            "token": "positive-700",
+            "type": "float",
+            "value": 28
+          },
+          {
+            "name": "positive/250",
+            "token": "positive-250",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "positive/1100",
+            "token": "positive-1100",
+            "type": "float",
+            "value": 44
+          },
+          {
+            "name": "positive/3600",
+            "token": "positive-3600",
+            "type": "float",
+            "value": 144
+          },
+          {
+            "name": "positive/2800",
+            "token": "positive-2800",
+            "type": "float",
+            "value": 112
+          },
+          {
+            "name": "positive/500",
+            "token": "positive-500",
+            "type": "float",
+            "value": 20
+          },
+          {
+            "name": "negative/3600",
+            "token": "negative-3600",
+            "type": "float",
+            "value": -144
+          },
+          {
+            "name": "negative/3400",
+            "token": "negative-3400",
+            "type": "float",
+            "value": -135
+          },
+          {
+            "name": "negative/3200",
+            "token": "negative-3200",
+            "type": "float",
+            "value": -128
+          },
+          {
+            "name": "negative/1400",
+            "token": "negative-1400",
+            "type": "float",
+            "value": -56
+          },
+          {
+            "name": "negative/2000",
+            "token": "negative-2000",
+            "type": "float",
+            "value": -80
+          },
+          {
+            "name": "negative/1600",
+            "token": "negative-1600",
+            "type": "float",
+            "value": -64
+          },
+          {
+            "name": "negative/2800",
+            "token": "negative-2800",
+            "type": "float",
+            "value": -112
+          },
+          {
+            "name": "negative/700",
+            "token": "negative-700",
+            "type": "float",
+            "value": -28
+          },
+          {
+            "name": "negative/2400",
+            "token": "negative-2400",
+            "type": "float",
+            "value": -96
+          },
+          {
+            "name": "negative/100",
+            "token": "negative-100",
+            "type": "float",
+            "value": -4
+          },
+          {
+            "name": "negative/1100",
+            "token": "negative-1100",
+            "type": "float",
+            "value": -44
+          },
+          {
+            "name": "negative/400",
+            "token": "negative-400",
+            "type": "float",
+            "value": -16
+          },
+          {
+            "name": "negative/900",
+            "token": "negative-900",
+            "type": "float",
+            "value": -36
+          },
+          {
+            "name": "negative/1200",
+            "token": "negative-1200",
+            "type": "float",
+            "value": -48
+          },
+          {
+            "name": "negative/800",
+            "token": "negative-800",
+            "type": "float",
+            "value": -32
+          },
+          {
+            "name": "negative/650",
+            "token": "negative-650",
+            "type": "float",
+            "value": -26
+          },
+          {
+            "name": "negative/500",
+            "token": "negative-500",
+            "type": "float",
+            "value": -20
+          },
+          {
+            "name": "negative/600",
+            "token": "negative-600",
+            "type": "float",
+            "value": -24
+          },
+          {
+            "name": "negative/150",
+            "token": "negative-150",
+            "type": "float",
+            "value": -6
+          },
+          {
+            "name": "negative/300",
+            "token": "negative-300",
+            "type": "float",
+            "value": -12
+          },
+          {
+            "name": "negative/250",
+            "token": "negative-250",
+            "type": "float",
+            "value": -10
+          },
+          {
+            "name": "negative/200",
+            "token": "negative-200",
+            "type": "float",
+            "value": -8
+          },
+          {
+            "name": "negative/50",
+            "token": "negative-50",
+            "type": "float",
+            "value": -2
+          },
+          {
+            "name": "negative/1000",
+            "token": "negative-1000",
+            "type": "float",
+            "value": -40
+          },
+          {
+            "name": "negative/px",
+            "token": "negative-px",
+            "type": "float",
+            "value": -1
+          },
+          {
+            "name": "positive/350",
+            "token": "positive-350",
+            "type": "float",
+            "value": 14
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Primitives - Radii": {
+      "id": "VariableCollectionId:40:560",
+      "modes": [
+        {
+          "id": "40:4",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "400",
+            "token": "400",
+            "type": "float",
+            "value": 16
+          },
+          {
+            "name": "200",
+            "token": "200",
+            "type": "float",
+            "value": 8
+          },
+          {
+            "name": "150",
+            "token": "150",
+            "type": "float",
+            "value": 6
+          },
+          {
+            "name": "250",
+            "token": "250",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "50",
+            "token": "50",
+            "type": "float",
+            "value": 2
+          },
+          {
+            "name": "800",
+            "token": "800",
+            "type": "float",
+            "value": 32
+          },
+          {
+            "name": "100",
+            "token": "100",
+            "type": "float",
+            "value": 4
+          },
+          {
+            "name": "1000",
+            "token": "1000",
+            "type": "float",
+            "value": 40
+          },
+          {
+            "name": "300",
+            "token": "300",
+            "type": "float",
+            "value": 12
+          },
+          {
+            "name": "0",
+            "token": "0",
+            "type": "float",
+            "value": 0
+          },
+          {
+            "name": "500",
+            "token": "500",
+            "type": "float",
+            "value": 20
+          },
+          {
+            "name": "600",
+            "token": "600",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "full",
+            "token": "full",
+            "type": "float",
+            "value": 999
+          },
+          {
+            "name": "700",
+            "token": "700",
+            "type": "float",
+            "value": 28
+          },
+          {
+            "name": "900",
+            "token": "900",
+            "type": "float",
+            "value": 36
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Primitives - Shadow": {
+      "id": "VariableCollectionId:40:723",
+      "modes": [
+        {
+          "id": "40:5",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "position/500",
+            "token": "position-500",
+            "type": "float",
+            "value": 20
+          },
+          {
+            "name": "position/600",
+            "token": "position-600",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "position/400",
+            "token": "position-400",
+            "type": "float",
+            "value": 16
+          },
+          {
+            "name": "position/250",
+            "token": "position-250",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "blur/none",
+            "token": "blur-none",
+            "type": "float",
+            "value": 0
+          },
+          {
+            "name": "spread/negative/50",
+            "token": "spread-negative-50",
+            "type": "float",
+            "value": -2
+          },
+          {
+            "name": "position/150",
+            "token": "position-150",
+            "type": "float",
+            "value": 6
+          },
+          {
+            "name": "spread/negative/200",
+            "token": "spread-negative-200",
+            "type": "float",
+            "value": -8
+          },
+          {
+            "name": "position/100",
+            "token": "position-100",
+            "type": "float",
+            "value": 4
+          },
+          {
+            "name": "spread/negative/150",
+            "token": "spread-negative-150",
+            "type": "float",
+            "value": -6
+          },
+          {
+            "name": "spread/negative/100",
+            "token": "spread-negative-100",
+            "type": "float",
+            "value": -4
+          },
+          {
+            "name": "spread/negative/75",
+            "token": "spread-negative-75",
+            "type": "float",
+            "value": -3
+          },
+          {
+            "name": "position/50",
+            "token": "position-50",
+            "type": "float",
+            "value": 2
+          },
+          {
+            "name": "blur/150",
+            "token": "blur-150",
+            "type": "float",
+            "value": 6
+          },
+          {
+            "name": "blur/600",
+            "token": "blur-600",
+            "type": "float",
+            "value": 24
+          },
+          {
+            "name": "blur/400",
+            "token": "blur-400",
+            "type": "float",
+            "value": 16
+          },
+          {
+            "name": "blur/75",
+            "token": "blur-75",
+            "type": "float",
+            "value": 3
+          },
+          {
+            "name": "blur/250",
+            "token": "blur-250",
+            "type": "float",
+            "value": 10
+          },
+          {
+            "name": "spread/negative/px",
+            "token": "spread-negative-px",
+            "type": "float",
+            "value": -1
+          },
+          {
+            "name": "position/px",
+            "token": "position-px",
+            "type": "float",
+            "value": 1
+          },
+          {
+            "name": "blur/100",
+            "token": "blur-100",
+            "type": "float",
+            "value": 4
+          },
+          {
+            "name": "blur/50",
+            "token": "blur-50",
+            "type": "float",
+            "value": 2
+          },
+          {
+            "name": "blur/700",
+            "token": "blur-700",
+            "type": "float",
+            "value": 32
+          },
+          {
+            "name": "blur/200",
+            "token": "blur-200",
+            "type": "float",
+            "value": 8
+          },
+          {
+            "name": "spread/negative/none",
+            "token": "spread-negative-none",
+            "type": "float",
+            "value": 0
+          },
+          {
+            "name": "position/0",
+            "token": "position-0",
+            "type": "float",
+            "value": 0
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Semantic - Colour": {
+      "id": "VariableCollectionId:40:811",
+      "modes": [
+        {
+          "id": "40:6",
+          "name": "Light"
+        },
+        {
+          "id": "40:7",
+          "name": "Dark"
+        }
+      ],
+      "variables": {
+        "colors": [
+          {
+            "name": "background/default",
+            "token": "background-default",
+            "type": "color",
+            "value": "#f7f7f7",
+            "values": {
+              "Light": "#f7f7f7",
+              "Dark": "#3b3d45"
+            }
+          },
+          {
+            "name": "background/subdued",
+            "token": "background-subdued",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Light": "#ffffff",
+              "Dark": "#2f3137"
+            }
+          },
+          {
+            "name": "background/strong",
+            "token": "background-strong",
+            "type": "color",
+            "value": "#ebebeb",
+            "values": {
+              "Light": "#ebebeb",
+              "Dark": "#525560"
+            }
+          },
+          {
+            "name": "content/default",
+            "token": "content-default",
+            "type": "color",
+            "value": "#2f3137",
+            "values": {
+              "Light": "#2f3137",
+              "Dark": "#ffffff"
+            }
+          },
+          {
+            "name": "content/subdued",
+            "token": "content-subdued",
+            "type": "color",
+            "value": "#3b3d45",
+            "values": {
+              "Light": "#3b3d45",
+              "Dark": "#f7f7f7"
+            }
+          },
+          {
+            "name": "heading/default",
+            "token": "heading-default",
+            "type": "color",
+            "value": "#e50063",
+            "values": {
+              "Light": "#e50063",
+              "Dark": "#beee62"
+            }
+          },
+          {
+            "name": "button/default/background",
+            "token": "button-default-background",
+            "type": "color",
+            "value": "#e50063",
+            "values": {
+              "Light": "#e50063",
+              "Dark": "#beee62"
+            }
+          },
+          {
+            "name": "button/default/content",
+            "token": "button-default-content",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Light": "#ffffff",
+              "Dark": "#2f3137"
+            }
+          },
+          {
+            "name": "tag/default/background",
+            "token": "tag-default-background",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Light": "#ffffff",
+              "Dark": "#525560"
+            }
+          },
+          {
+            "name": "tag/default/content",
+            "token": "tag-default-content",
+            "type": "color",
+            "value": "#3b3d45",
+            "values": {
+              "Light": "#3b3d45",
+              "Dark": "#f7f7f7"
+            }
+          },
+          {
+            "name": "button/hover/background",
+            "token": "button-hover-background",
+            "type": "color",
+            "value": "#2f3137",
+            "values": {
+              "Light": "#2f3137",
+              "Dark": "#2f3137"
+            }
+          },
+          {
+            "name": "button/hover/content",
+            "token": "button-hover-content",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Light": "#ffffff",
+              "Dark": "#ffffff"
+            }
+          },
+          {
+            "name": "button/focus/ring",
+            "token": "button-focus-ring",
+            "type": "color",
+            "value": "#2f3137",
+            "values": {
+              "Light": "#2f3137",
+              "Dark": "#ffffff"
+            }
+          },
+          {
+            "name": "tag/hover/background",
+            "token": "tag-hover-background",
+            "type": "color",
+            "value": "#2f3137",
+            "values": {
+              "Light": "#2f3137",
+              "Dark": "#2f3137"
+            }
+          },
+          {
+            "name": "tag/hover/content",
+            "token": "tag-hover-content",
+            "type": "color",
+            "value": "#ffffff",
+            "values": {
+              "Light": "#ffffff",
+              "Dark": "#ffffff"
+            }
+          },
+          {
+            "name": "heading/underline",
+            "token": "heading-underline",
+            "type": "color",
+            "value": "rgba(229, 0, 99, 0.15)",
+            "values": {
+              "Light": "rgba(229, 0, 99, 0.15)",
+              "Dark": "rgba(190, 238, 98, 0.15)"
+            }
+          },
+          {
+            "name": "background/inverse",
+            "token": "background-inverse",
+            "type": "color",
+            "value": "#3b3d45",
+            "values": {
+              "Light": "#3b3d45",
+              "Dark": "#f7f7f7"
+            }
+          },
+          {
+            "name": "accent/default",
+            "token": "accent-default",
+            "type": "color",
+            "value": "#e50063",
+            "values": {
+              "Light": "#e50063",
+              "Dark": "#beee62"
+            }
+          },
+          {
+            "name": "accent/strong",
+            "token": "accent-strong",
+            "type": "color",
+            "value": "#c60257",
+            "values": {
+              "Light": "#c60257",
+              "Dark": "#aadd4a"
+            }
+          },
+          {
+            "name": "accent/transparent-mid",
+            "token": "accent-transparent-mid",
+            "type": "color",
+            "value": "rgba(229, 0, 99, 0.5)",
+            "values": {
+              "Light": "rgba(229, 0, 99, 0.5)",
+              "Dark": "rgba(190, 238, 98, 0.5)"
+            }
+          },
+          {
+            "name": "accent/transparent-light",
+            "token": "accent-transparent-light",
+            "type": "color",
+            "value": "rgba(229, 0, 99, 0.15)",
+            "values": {
+              "Light": "rgba(229, 0, 99, 0.15)",
+              "Dark": "rgba(190, 238, 98, 0.15)"
+            }
+          },
+          {
+            "name": "shadow/default",
+            "token": "shadow-default",
+            "type": "color",
+            "value": "#ebebeb",
+            "values": {
+              "Light": "#ebebeb",
+              "Dark": "#2f3137"
+            }
+          }
+        ],
+        "numbers": [],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Semantic - Radii": {
+      "id": "VariableCollectionId:42:12",
+      "modes": [
+        {
+          "id": "42:0",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "button/default",
+            "token": "button-default",
+            "type": "float",
+            "value": 999
+          },
+          {
+            "name": "tag/default",
+            "token": "tag-default",
+            "type": "float",
+            "value": 999
+          },
+          {
+            "name": "panel/default",
+            "token": "panel-default",
+            "type": "float",
+            "value": 24
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Semantic - Typography": {
+      "id": "VariableCollectionId:42:16",
+      "modes": [
+        {
+          "id": "42:1",
+          "name": "Desktop"
+        },
+        {
+          "id": "42:2",
+          "name": "Tablet"
+        },
+        {
+          "id": "42:3",
+          "name": "Mobile"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "font-size/headings/xl",
+            "token": "font-size-headings-xl",
+            "type": "float",
+            "value": 64,
+            "values": {
+              "Desktop": 64,
+              "Tablet": 56,
+              "Mobile": 40
+            }
+          },
+          {
+            "name": "font-size/content/xl",
+            "token": "font-size-content-xl",
+            "type": "float",
+            "value": 26,
+            "values": {
+              "Desktop": 26,
+              "Tablet": 22,
+              "Mobile": 18
+            }
+          },
+          {
+            "name": "line-height/headings/xl",
+            "token": "line-height-headings-xl",
+            "type": "float",
+            "value": 64,
+            "values": {
+              "Desktop": 64,
+              "Tablet": 56,
+              "Mobile": 40
+            }
+          },
+          {
+            "name": "font-size/content/lg",
+            "token": "font-size-content-lg",
+            "type": "float",
+            "value": 20,
+            "values": {
+              "Desktop": 20,
+              "Tablet": 18,
+              "Mobile": 15
+            }
+          },
+          {
+            "name": "line-height/content/xl",
+            "token": "line-height-content-xl",
+            "type": "float",
+            "value": 34,
+            "values": {
+              "Desktop": 34,
+              "Tablet": 30,
+              "Mobile": 26
+            }
+          },
+          {
+            "name": "line-height/content/lg",
+            "token": "line-height-content-lg",
+            "type": "float",
+            "value": 30,
+            "values": {
+              "Desktop": 30,
+              "Tablet": 28,
+              "Mobile": 24
+            }
+          },
+          {
+            "name": "letter-spacing/headings/xl",
+            "token": "letter-spacing-headings-xl",
+            "type": "float",
+            "value": -2,
+            "values": {
+              "Desktop": -2,
+              "Tablet": -2,
+              "Mobile": -2
+            }
+          },
+          {
+            "name": "letter-spacing/content/xl",
+            "token": "letter-spacing-content-xl",
+            "type": "float",
+            "value": -0.5,
+            "values": {
+              "Desktop": -0.5,
+              "Tablet": -0.5,
+              "Mobile": -0.5
+            }
+          },
+          {
+            "name": "letter-spacing/content/lg",
+            "token": "letter-spacing-content-lg",
+            "type": "float",
+            "value": -0.30000001192092896,
+            "values": {
+              "Desktop": -0.30000001192092896,
+              "Tablet": -0.30000001192092896,
+              "Mobile": -0.30000001192092896
+            }
+          },
+          {
+            "name": "font-size/content/sm",
+            "token": "font-size-content-sm",
+            "type": "float",
+            "value": 15,
+            "values": {
+              "Desktop": 15,
+              "Tablet": 14,
+              "Mobile": 13
+            }
+          },
+          {
+            "name": "font-size/content/md",
+            "token": "font-size-content-md",
+            "type": "float",
+            "value": 18,
+            "values": {
+              "Desktop": 18,
+              "Tablet": 16,
+              "Mobile": 14
+            }
+          },
+          {
+            "name": "line-height/content/md",
+            "token": "line-height-content-md",
+            "type": "float",
+            "value": 26,
+            "values": {
+              "Desktop": 26,
+              "Tablet": 24,
+              "Mobile": 22
+            }
+          },
+          {
+            "name": "line-height/content/sm",
+            "token": "line-height-content-sm",
+            "type": "float",
+            "value": 24,
+            "values": {
+              "Desktop": 24,
+              "Tablet": 22,
+              "Mobile": 20
+            }
+          },
+          {
+            "name": "letter-spacing/content/md",
+            "token": "letter-spacing-content-md",
+            "type": "float",
+            "value": -0.10000000149011612,
+            "values": {
+              "Desktop": -0.10000000149011612,
+              "Tablet": -0.10000000149011612,
+              "Mobile": -0.10000000149011612
+            }
+          },
+          {
+            "name": "letter-spacing/content/sm",
+            "token": "letter-spacing-content-sm",
+            "type": "float",
+            "value": 0,
+            "values": {
+              "Desktop": 0,
+              "Tablet": 0,
+              "Mobile": 0
+            }
+          },
+          {
+            "name": "font-size/headings/lg",
+            "token": "font-size-headings-lg",
+            "type": "float",
+            "value": 48,
+            "values": {
+              "Desktop": 48,
+              "Tablet": 40,
+              "Mobile": 28
+            }
+          },
+          {
+            "name": "line-height/headings/lg",
+            "token": "line-height-headings-lg",
+            "type": "float",
+            "value": 48,
+            "values": {
+              "Desktop": 48,
+              "Tablet": 40,
+              "Mobile": 28
+            }
+          },
+          {
+            "name": "letter-spacing/headings/lg",
+            "token": "letter-spacing-headings-lg",
+            "type": "float",
+            "value": -1,
+            "values": {
+              "Desktop": -1,
+              "Tablet": -1,
+              "Mobile": -1
+            }
+          },
+          {
+            "name": "font-size/headings/md",
+            "token": "font-size-headings-md",
+            "type": "float",
+            "value": 36,
+            "values": {
+              "Desktop": 36,
+              "Tablet": 32,
+              "Mobile": 24
+            }
+          },
+          {
+            "name": "line-height/headings/md",
+            "token": "line-height-headings-md",
+            "type": "float",
+            "value": 36,
+            "values": {
+              "Desktop": 36,
+              "Tablet": 32,
+              "Mobile": 26
+            }
+          },
+          {
+            "name": "letter-spacing/headings/md",
+            "token": "letter-spacing-headings-md",
+            "type": "float",
+            "value": -1,
+            "values": {
+              "Desktop": -1,
+              "Tablet": -1,
+              "Mobile": -1
+            }
+          },
+          {
+            "name": "font-size/headings/sm",
+            "token": "font-size-headings-sm",
+            "type": "float",
+            "value": 24,
+            "values": {
+              "Desktop": 24,
+              "Tablet": 22,
+              "Mobile": 18
+            }
+          },
+          {
+            "name": "line-height/headings/sm",
+            "token": "line-height-headings-sm",
+            "type": "float",
+            "value": 24,
+            "values": {
+              "Desktop": 24,
+              "Tablet": 22,
+              "Mobile": 18
+            }
+          },
+          {
+            "name": "letter-spacing/headings/sm",
+            "token": "letter-spacing-headings-sm",
+            "type": "float",
+            "value": -0.5,
+            "values": {
+              "Desktop": -0.5,
+              "Tablet": -0.5,
+              "Mobile": -0.5
+            }
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    },
+    "Semantic - Layout": {
+      "id": "VariableCollectionId:229:181",
+      "modes": [
+        {
+          "id": "229:0",
+          "name": "Desktop"
+        },
+        {
+          "id": "229:1",
+          "name": "Tablet"
+        },
+        {
+          "id": "229:2",
+          "name": "Mobile"
+        }
+      ],
+      "variables": {
+        "colors": [],
+        "numbers": [
+          {
+            "name": "horizontal/outer-gutter",
+            "token": "horizontal-outer-gutter",
+            "type": "float",
+            "value": 100,
+            "values": {
+              "Desktop": 100,
+              "Tablet": 60,
+              "Mobile": 20
+            }
+          },
+          {
+            "name": "horizontal/columns",
+            "token": "horizontal-columns",
+            "type": "float",
+            "value": 12,
+            "values": {
+              "Desktop": 12,
+              "Tablet": 12,
+              "Mobile": 6
+            }
+          },
+          {
+            "name": "horizontal/inner-gutter",
+            "token": "horizontal-inner-gutter",
+            "type": "float",
+            "value": 32,
+            "values": {
+              "Desktop": 32,
+              "Tablet": 32,
+              "Mobile": 32
+            }
+          },
+          {
+            "name": "vertical/inner-gap/lg",
+            "token": "vertical-inner-gap-lg",
+            "type": "float",
+            "value": 60,
+            "values": {
+              "Desktop": 60,
+              "Tablet": 60,
+              "Mobile": 40
+            }
+          },
+          {
+            "name": "vertical/outer-gap",
+            "token": "vertical-outer-gap",
+            "type": "float",
+            "value": 100,
+            "values": {
+              "Desktop": 100,
+              "Tablet": 60,
+              "Mobile": 40
+            }
+          },
+          {
+            "name": "breakpoint/min",
+            "token": "breakpoint-min",
+            "type": "float",
+            "value": 961,
+            "values": {
+              "Desktop": 961,
+              "Tablet": 541,
+              "Mobile": 320
+            }
+          },
+          {
+            "name": "breakpoint/max",
+            "token": "breakpoint-max",
+            "type": "float",
+            "value": 999999,
+            "values": {
+              "Desktop": 999999,
+              "Tablet": 960,
+              "Mobile": 540
+            }
+          },
+          {
+            "name": "vertical/inner-gap/md",
+            "token": "vertical-inner-gap-md",
+            "type": "float",
+            "value": 24,
+            "values": {
+              "Desktop": 24,
+              "Tablet": 24,
+              "Mobile": 24
+            }
+          }
+        ],
+        "strings": [],
+        "booleans": []
+      }
+    }
+  },
+  "metadata": {
+    "exportDate": "2026-01-07T13:46:18.160Z",
+    "figmaFileKey": "unknown",
+    "fileName": "Figma to code testing 01",
+    "pluginVersion": "1.0.0",
+    "collectionsFound": 9,
+    "collectionsExported": 9
+  }
+}

@@ -1,0 +1,107 @@
+/* Desktop styles */
+.blog-teaser-item {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: repeat(3, fit-content);
+  column-gap: var(--spacing-lg);
+  row-gap: var(--spacing-sm);
+  padding: var(--spacing-xl) 0;
+  border-radius: var(--border-radius-panel);
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.2s;
+}
+
+.blog-teaser-item:hover {
+  background-color: var(--background-subdued);
+}
+
+.blog-teaser-date {
+  grid-area: 1 / 2 / auto / span 8;
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-semibold);
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: var(--letter-spacing-content-md);
+  color: var(--content-subdued);
+  margin: 0;
+}
+
+.blog-teaser-headline {
+  grid-area: 2 / 2 / auto / span 9;
+  font-family: var(--font-family-headings);
+  font-weight: var(--font-weight-extra-bold);
+  font-size: 36px;
+  line-height: 36px;
+  letter-spacing: var(--letter-spacing-headings-md);
+  color: var(--heading-default);
+  margin: 0;
+}
+
+.blog-teaser-description {
+  grid-area: 3 / 2 / auto / span 7;
+  padding-top: var(--spacing-sm);
+}
+
+.blog-teaser-description p {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-regular);
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: var(--letter-spacing-content-md);
+  color: var(--content-default);
+  margin: 0;
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) {
+  .blog-teaser-date {
+    grid-area: 1 / 2 / auto / span 10;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .blog-teaser-headline {
+    grid-area: 2 / 2 / auto / span 10;
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .blog-teaser-description {
+    grid-area: 3 / 2 / auto / span 10;
+  }
+
+  .blog-teaser-description p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .blog-teaser-item {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .blog-teaser-date {
+    grid-area: 1 / 1;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .blog-teaser-headline {
+    grid-area: 2 / 1;
+    font-size: 24px;
+    line-height: 26px;
+  }
+
+  .blog-teaser-description {
+    grid-area: 3 / 1;
+  }
+
+  .blog-teaser-description p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}

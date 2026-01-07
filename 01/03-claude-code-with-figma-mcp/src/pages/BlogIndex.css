@@ -1,0 +1,14 @@
+.blog-index {
+  min-height: 100vh;
+  background-color: var(--background-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--vertical-inner-gap-lg);
+  padding: var(--vertical-outer-gap) var(--horizontal-outer-gutter);
+}
+
+.blog-item-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma-mcp-server__get_screenshot",
+      "mcp__figma-mcp-server__get_design_context",
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(curl:*)",
+      "Bash(npm run dev:*)",
+      "mcp__figma-mcp-server__get_metadata"
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+/* Import Onest font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&display=swap');
+
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Design Tokens - CSS Custom Properties */
+:root {
+  /* Colors - Light mode (default) */
+  --background-default: #f7f7f7;
+  --background-subdued: #ffffff;
+  --content-default: #2f3137;
+  --content-subdued: #3b3d45;
+  --heading-default: #e50063;
+  --accent-strong: #c60257;
+  --button-default-background: #e50063;
+  --button-default-text: #ffffff;
+  --button-hover-background: #2f3137;
+  --button-hover-text: #ffffff;
+  --accent-transparent-light: rgba(229, 0, 99, 0.15);
+
+  /* Typography - Font Families */
+  --font-family-headings: 'Onest', sans-serif;
+  --font-family-text: 'Onest', sans-serif;
+
+  /* Typography - Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extra-bold: 800;
+
+  /* Typography - Font Sizes */
+  --font-size-headings-xl: 64px;
+  --font-size-headings-md: 36px;
+  --font-size-headings-sm: 24px;
+  --font-size-content-xl: 26px;
+  --font-size-content-md: 18px;
+
+  /* Typography - Line Heights */
+  --line-height-headings-xl: 64px;
+  --line-height-headings-md: 36px;
+  --line-height-headings-sm: 24px;
+  --line-height-content-xl: 34px;
+  --line-height-content-md: 26px;
+
+  /* Typography - Letter Spacing */
+  --letter-spacing-headings-xl: -2px;
+  --letter-spacing-headings-md: -1px;
+  --letter-spacing-headings-sm: -0.5px;
+  --letter-spacing-content-xl: -0.5px;
+  --letter-spacing-content-md: -0.1px;
+
+  /* Spacing */
+  --spacing-none: 0px;
+  --spacing-xs: 10px;
+  --spacing-sm: 12px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 36px;
+  --spacing-2xl: 60px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 100px;
+
+  /* Layout - Desktop */
+  --horizontal-outer-gutter: 100px;
+  --vertical-outer-gap: 100px;
+  --vertical-inner-gap-lg: 60px;
+  --vertical-inner-gap-md: 24px;
+
+  /* Border Radius */
+  --border-radius-full: 999px;
+  --border-radius-panel: 24px;
+  --border-radius-button: 999px;
+}
+
+/* Dark mode overrides */
+[data-theme="dark"] {
+  --background-default: #3b3d45;
+  --background-subdued: #2f3137;
+  --content-default: #ffffff;
+  --content-subdued: #b8bcc4;
+  --heading-default: #beee62;
+  --accent-strong: #aadd4a;
+  --button-default-background: #beee62;
+  --button-default-text: #2f3137;
+  --button-hover-background: #2f3137;
+  --button-hover-text: #ffffff;
+  --accent-transparent-light: rgba(190, 238, 98, 0.15);
+}
+
+/* Base Styles */
+html,
+body {
+  height: 100%;
+  font-family: var(--font-family-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--background-default);
+  color: var(--content-default);
+}
+
+#root {
+  min-height: 100%;
+}
+
+/* Remove default button styles */
+button {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Responsive breakpoints - Tablet */
+@media (max-width: 1024px) {
+  :root {
+    --horizontal-outer-gutter: 60px;
+    --vertical-outer-gap: 60px;
+    --vertical-inner-gap-lg: 60px;
+  }
+}
+
+/* Responsive breakpoints - Mobile */
+@media (max-width: 768px) {
+  :root {
+    --horizontal-outer-gutter: 20px;
+    --vertical-outer-gap: 40px;
+    --vertical-inner-gap-lg: 40px;
+  }
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--horizontal-outer-gutter);
+}

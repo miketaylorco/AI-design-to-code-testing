@@ -1,0 +1,6 @@
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  width: 100%;
+}

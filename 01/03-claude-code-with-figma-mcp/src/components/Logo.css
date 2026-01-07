@@ -1,0 +1,74 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.logo-with-back {
+  display: flex;
+  gap: var(--spacing-xs);
+  align-items: center;
+}
+
+.logo-text {
+  font-family: var(--font-family-headings);
+  font-weight: var(--font-weight-extra-bold);
+  font-size: var(--font-size-headings-xl);
+  line-height: var(--line-height-headings-xl);
+  letter-spacing: var(--letter-spacing-headings-xl);
+  color: var(--accent-strong);
+  margin: 0;
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) {
+  .logo-text {
+    font-size: 56px;
+    line-height: 56px;
+    letter-spacing: -1.75px;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .logo-text {
+    font-size: 44px;
+    line-height: 44px;
+    letter-spacing: -1.375px;
+  }
+}
+
+.logo-text-small {
+  font-size: var(--font-size-headings-sm);
+  line-height: var(--line-height-headings-sm);
+  letter-spacing: var(--letter-spacing-headings-sm);
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--button-default-background);
+  border-radius: var(--border-radius-button);
+  padding: var(--spacing-xs) 20px;
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background-color: var(--button-hover-background);
+}
+
+/* Arrow stays white in both light and dark mode */
+.back-button .icon-arrow-left img {
+  filter: brightness(0) invert(1);
+}
+
+/* On hover in dark mode, arrow stays white */
+[data-theme="dark"] .back-button:hover .icon-arrow-left img {
+  filter: brightness(0) invert(1);
+}
+
+/* Default state in dark mode - dark arrow on lime background */
+[data-theme="dark"] .back-button .icon-arrow-left img {
+  filter: brightness(0);
+}

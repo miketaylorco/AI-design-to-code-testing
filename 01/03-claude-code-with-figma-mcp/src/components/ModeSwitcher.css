@@ -1,0 +1,20 @@
+.mode-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs);
+  border: 1px solid var(--accent-transparent-light);
+  border-radius: var(--border-radius-full);
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.mode-switcher:hover {
+  background-color: var(--accent-transparent-light);
+}
+
+.mode-switcher:focus-visible {
+  outline: 2px solid var(--heading-default);
+  outline-offset: 2px;
+}
